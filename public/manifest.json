@@ -1,0 +1,21 @@
+{
+  "name": "Handymen Construction & Sanitation Company Limited",
+  "short_name": "Handymen Construction",
+  "description": "Professional construction, sanitation, and agricultural services in Uganda",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/Selected logo for Handymen.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-handymen.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
